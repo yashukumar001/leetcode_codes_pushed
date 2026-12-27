@@ -69,4 +69,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/yashukumar001/leetcode_codes_pushed/tree/master/0435-non-overlapping-intervals) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/yashukumar001/leetcode_codes_pushed/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/yashukumar001/leetcode_codes_pushed/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/yashukumar001/leetcode_codes_pushed/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/yashukumar001/leetcode_codes_pushed/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
